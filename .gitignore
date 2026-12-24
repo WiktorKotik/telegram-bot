@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# окружение и локальные базы
+.env
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/

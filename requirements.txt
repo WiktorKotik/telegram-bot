@@ -1,0 +1,2 @@
+aiogram==3.34.0
+psycopg[binary]==3.3.10
